@@ -1,0 +1,33 @@
+project:
+  type: website
+
+website:
+  title: "Sairam Satwik Kondamudi"
+  site-url: https://7wik.github.io
+  description: "Notes on ML and reinforcement learning, mostly written while building things from scratch."
+  navbar:
+    right:
+      - text: Posts
+        href: posts.qmd
+      - icon: github
+        href: https://github.com/7wik
+      - icon: linkedin
+        href: https://www.linkedin.com/in/sairam-satwik-kondamudi
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=JMbDO7wAAAAJ
+        aria-label: Google Scholar
+  page-footer:
+    left: "© 2026 Sairam Satwik Kondamudi · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [flatly, styles.scss]
+      dark: [darkly, styles.scss]
+    code-copy: true
+    highlight-style: github
+    toc: true
+
+execute:
+  freeze: auto

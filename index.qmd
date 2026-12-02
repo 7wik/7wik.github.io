@@ -1,0 +1,29 @@
+---
+title: "Sairam Satwik Kondamudi"
+aliases:
+  - about.html
+  - /about/
+image: https://github.com/7wik.png
+about:
+  template: jolla
+  image-shape: round
+  links:
+    - icon: github
+      href: https://github.com/7wik
+    - icon: linkedin
+      href: https://www.linkedin.com/in/sairam-satwik-kondamudi
+    - icon: mortarboard
+      href: https://scholar.google.com/citations?user=JMbDO7wAAAAJ
+    - icon: envelope
+      href: mailto:satwik7545@gmail.com
+---
+
+Hi! SK works too, if that's a mouthful.
+
+I'm an ML enthusiast who switches between the researcher and engineer hats depending on what the problem needs. I love digging through research papers, and I've tried my hand at publishing a few ([Google Scholar](https://scholar.google.com/citations?user=JMbDO7wAAAAJ)).
+
+Along the way I did my Master's in Electrical Engineering at Columbia University, interned at [CCC Intelligent Solutions](https://cccis.com/) working on cost estimation with a Transformer encoder, and worked as a Senior Research Associate on the AI-ML team at EY, building deep learning solutions for internal and client problems. I did my Bachelor's in Electrical Engineering at IIT BHU Varanasi, followed by a year as a research intern at IIT Hyderabad.
+
+I've worked across reinforcement learning, computer vision and deep learning, and I'm grateful to [Prof. Vineeth Balasubramanian](https://www.iith.ac.in/~vineethnb/), [Prof. Lakshmanan Kailasam](https://www.iitbhu.ac.in/dept/cse/people/lakshmanankcse) and [Sanjeev Sharma](https://www.linkedin.com/in/sanjeevsharmaiitr/) for mentoring me along the way.
+
+[My posts](posts.qmd) are where I write up what I learn. Lately that means reimplementing RL algorithms in plain numpy, on the way to LLM post-training (RLHF, PPO, GRPO). Code lives at [github.com/7wik/RL-basics](https://github.com/7wik/RL-basics).

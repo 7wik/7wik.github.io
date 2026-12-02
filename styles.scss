@@ -1,0 +1,15 @@
+/*-- scss:defaults --*/
+$font-family-sans-serif: "Inter", system-ui, -apple-system, sans-serif;
+$font-family-monospace: "JetBrains Mono", ui-monospace, monospace;
+$link-color: #2a7ab0;
+
+/*-- scss:rules --*/
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono&display=swap");
+
+body {
+  line-height: 1.7;
+}
+
+.quarto-title-banner {
+  background: linear-gradient(120deg, #1d3a4f, #2a7ab0);
+}

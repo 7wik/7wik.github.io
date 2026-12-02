@@ -1,6 +1,10 @@
 ---
-layout: post
-title: Monte Carlo Tree Search
+title: "Monte Carlo Tree Search"
+date: 2019-09-25
+categories: [reinforcement learning]
+aliases:
+  - /monte-carlo-tree-search/
+draft: true
 ---
 
 Hi!
@@ -17,14 +21,3 @@ The algorithm is primarily dependent on the 4 steps mentioned below:-
 3. Rollout/simulation: In this step, we perform simulation by selecting nodes randomly and proceed till the end of the game
 4. Backpropogation: In this step, we add the final outcome of the game to all the nodes in the path that led to that particular outcome. (This is not to be confused with the backprop in gradient based learning of neural networks)
  In every game, we use these 4 steps to train our AI-player.
-
-
-
-
-
-
-
-
-
-
-

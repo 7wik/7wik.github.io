@@ -6,6 +6,7 @@ website:
   site-url: https://7wik.github.io
   description: "Notes on ML and reinforcement learning, mostly written while building things from scratch."
   navbar:
+    background: light
     right:
       - text: Posts
         href: posts.qmd
@@ -28,6 +29,7 @@ format:
     code-copy: true
     highlight-style: github
     toc: true
+    html-math-method: katex
 
 execute:
   freeze: auto

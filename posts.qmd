@@ -4,9 +4,9 @@ listing:
   contents: posts
   sort: "date desc"
   type: default
-  categories: true
+  categories: false
+  fields: [date, title, description, categories]
   feed: true
-page-layout: full
 title-block-banner: false
 toc: false
 ---
